@@ -1,0 +1,26 @@
+{
+  "adapter": "LoRA",
+  "completed_repeats_per_base_model": 2,
+  "dataset": "SENSUS SFT v1.1",
+  "epochs": 8,
+  "evaluation_generation": {
+    "max_tokens": 900,
+    "temperature": 0,
+    "thinking": false
+  },
+  "learning_rate": 0.0003,
+  "lora_rank": 32,
+  "method": "supervised fine-tuning",
+  "recorded_base_models": [
+    "accounts/fireworks/models/qwen3-14b",
+    "accounts/fireworks/models/qwen3-8b",
+    "accounts/fireworks/models/qwen3p8-27b"
+  ],
+  "recorded_dataset": "SENSUS SFT v1.0",
+  "recorded_training_sha256": "80517e14ef5f0a013516a4d5a024fc9525384fc2b64885fb65b9fc38027957d4",
+  "reproduction_note": "Historical settings; endpoint availability and training implementations may change. New runs need independent evaluation.",
+  "service_defaults": "Batch size, LoRA alpha, target modules and maximum sequence length were the training service defaults for each base model and are not recorded separately.",
+  "training_examples": 1015,
+  "training_file": "train.jsonl",
+  "training_sha256": "901bb013950c832c471fc2f9d3eaf9c912f6084b5655d9a3a4cbd29c472509e4"
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use the benchmark or the results, please cite the technical report."
+title: "SENSUS Bench 1.0 (training data and evaluation kit)"
+type: dataset
+date-released: "2026-10-29"
+license:
+  - CC-BY-4.0
+  - MIT
+url: "https://huggingface.co/datasets/Lorm-Labs/sensus-bench-v1"
+repository-code: "https://github.com/lorm-labs/sensus-bench-1.0"
+authors:
+  - name: "Lorm Labs"
+preferred-citation:
+  type: report
+  title: "Teaching Models to Read and Respond to a Learner's Reasoning: SENSUS Bench and an Open SFT Dataset for Grade 4 and 5 Fraction and Decimal Errors"
+  authors:
+    - family-names: "Wang"
+      given-names: "Karen"
+      affiliation: "Georgetown University"
+  institution:
+    name: "Georgetown University"
+  year: 2026
+  month: 11
+  url: "https://lorm.ai/research/teaching-models-to-read-learner-reasoning"

@@ -1,0 +1,44 @@
+{
+  "code_license": "MIT",
+  "dataset_version": "1.1",
+  "files": {
+    "LICENSE": {
+      "bytes": 19004,
+      "sha256": "50bf967863bdbb2174e9762bf80a714914792f01083bb9aa02c65152d2816316"
+    },
+    "LICENSE-CODE": {
+      "bytes": 1072,
+      "sha256": "d032c4b1d798eccb65c2ec9c7f8f6dd4c6f43cc17ec6bc8d2aed99836f5148d0"
+    },
+    "README.md": {
+      "bytes": 5758,
+      "sha256": "f7ca9fdeff216357d49d9382debaf751c8770086fce8133f470bb7b89bf27b33"
+    },
+    "TRAINING.md": {
+      "bytes": 2955,
+      "sha256": "6018e58cb49bc6109f2fe67079d192be0f9738293b46e571a2b968dfe3ce5cb7"
+    },
+    "recipe.json": {
+      "bytes": 1078,
+      "sha256": "c13e6545f1448180a5472415ada28983dcf60c133f0a8d7456a076faf16e1461"
+    },
+    "train.jsonl": {
+      "bytes": 1165807,
+      "sha256": "901bb013950c832c471fc2f9d3eaf9c912f6084b5655d9a3a4cbd29c472509e4"
+    },
+    "verify.py": {
+      "bytes": 2769,
+      "sha256": "abc81819d881dba78867b031d6406c57ee4e8ab1d167becd6a9c60c2b8ff345f"
+    }
+  },
+  "format": "JSON Lines chat messages",
+  "language": "en",
+  "license": "CC-BY-4.0",
+  "name": "SENSUS SFT",
+  "package_version": "1.3",
+  "recorded_training_sha256": "80517e14ef5f0a013516a4d5a024fc9525384fc2b64885fb65b9fc38027957d4",
+  "release_date": "2026-10-26",
+  "training_conversations": 1015,
+  "training_sha256": "901bb013950c832c471fc2f9d3eaf9c912f6084b5655d9a3a4cbd29c472509e4",
+  "version": "1.3"
+}

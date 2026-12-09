@@ -1,0 +1,82 @@
+[
+  {
+    "base": "Qwen3.8-27B",
+    "families": 76,
+    "label": "Qwen3.8-27B (Lorm)",
+    "mean": 0.838,
+    "model": "qwen3.8-27b-sensus-sft",
+    "passes": 24,
+    "training": "sft",
+    "training_conversations": 1015
+  },
+  {
+    "base": "Qwen3-14B",
+    "families": 76,
+    "label": "Qwen3-14B (Lorm)",
+    "mean": 0.72,
+    "model": "qwen3-14b-sensus-sft",
+    "passes": 14,
+    "training": "sft",
+    "training_conversations": 1015
+  },
+  {
+    "base": "Qwen3-8B",
+    "families": 76,
+    "label": "Qwen3-8B (Lorm)",
+    "mean": 0.626,
+    "model": "qwen3-8b-sensus-sft",
+    "passes": 7,
+    "training": "sft",
+    "training_conversations": 1015
+  },
+  {
+    "base": "GPT-6 Sol",
+    "families": 76,
+    "label": "GPT-6 Sol",
+    "mean": 0.525,
+    "model": "gpt-6-sol",
+    "passes": 0,
+    "training": "none",
+    "training_conversations": 0
+  },
+  {
+    "base": "Opus 5.5",
+    "families": 76,
+    "label": "Opus 5.5",
+    "mean": 0.461,
+    "model": "opus-5.5",
+    "passes": 0,
+    "training": "none",
+    "training_conversations": 0
+  },
+  {
+    "base": "Nemotron 3 Ultra",
+    "families": 76,
+    "label": "Nemotron 3 Ultra (NVIDIA)",
+    "mean": 0.356,
+    "model": "nemotron-3-ultra",
+    "passes": 0,
+    "training": "none",
+    "training_conversations": 0
+  },
+  {
+    "base": "Kimi K3",
+    "families": 76,
+    "label": "Kimi K3",
+    "mean": 0.331,
+    "model": "kimi-k3",
+    "passes": 0,
+    "training": "none",
+    "training_conversations": 0
+  },
+  {
+    "base": "Qwen3.8-27B",
+    "families": 76,
+    "label": "Qwen3.8-27B (untuned)",
+    "mean": 0.29,
+    "model": "qwen3.8-27b-untuned",
+    "passes": 0,
+    "training": "none",
+    "training_conversations": 0
+  }
+]

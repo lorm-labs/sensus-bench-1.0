@@ -1,0 +1,13 @@
+SENSUS Bench 1.0
+Copyright 2026 Lorm Labs, Inc.
+
+The data in this repository is licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0). This covers the SENSUS SFT v1.1 training data in training/ and the
+SENSUS Bench v1 Evaluation data in evaluation/. Each folder's own LICENSE file gives its
+notice and suggested attribution. The full legal code is in LICENSE and is also available at
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+The scripts in both folders are licensed under the MIT License; see LICENSE-CODE.
+
+Recorded replies of third-party models are included as evaluation outputs. Their use may also
+be subject to the terms of those models' providers.
